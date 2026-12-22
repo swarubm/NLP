@@ -273,6 +273,7 @@ The repository is organized into specialized project folders:
 
 07 Building Our own Text classifier/
 ├── Custom classifier implementation
+├── Spam message EDA and final classifier notebooks
 ├── Model training and evaluation
 └── Performance metrics
 
